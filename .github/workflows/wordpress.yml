@@ -75,10 +75,9 @@ jobs:
           test ! -e "svn/tags/$VERSION"
           mkdir -p svn/assets
           rsync -a --delete "dist/wordpress/$SLUG/" svn/trunk/
-          if test -f .wordpress-org/banner-772x250.png; then
-            rsync -a --exclude=README.md .wordpress-org/ svn/assets/
-          fi
+          rsync -a --exclude=README.md .wordpress-org/ svn/assets/
           svn add --force svn/trunk svn/assets
+          find svn/assets -type f -name '*.png' -exec svn propset svn:mime-type image/png {} +
           svn status --xml svn | python3 scripts/svn-remove-missing.py
           svn copy svn/trunk "svn/tags/$VERSION"
           svn status svn

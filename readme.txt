@@ -4,13 +4,21 @@ Tags: live chat, customer support, hamgoo, woocommerce, chat
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Connect Hamgoo chat with a widget key. Control where chat appears and when it loads, including on WooCommerce pages.
 
 == Description ==
+
+هم‌گو، چت آنلاین همکاران، ارتباط بازدیدکنندگان سایت وردپرسی را با تیم پاسخ‌گویی شما فراهم می‌کند. گفتگوها در پنل همکاران مدیریت می‌شوند و با این افزونه می‌توانید محل نمایش و زمان بارگذاری چت را تنظیم کنید.
+
+برای شروع، سرویس هم‌گو و یک ویجت فعال در حساب همکاران لازم است. افزونه رایگان است و سرویس ابری متصل ممکن است هزینه داشته باشد. برای آشنایی با سرویس، خرید و دریافت مشاوره به https://hamkaran.cloud/ مراجعه کنید.
+
+همکاران در کنار هم‌گو، خدمات تلفن ابری و مرکز تماس ابری برای پاسخ‌گویی به تماس‌های مشتریان ارائه می‌کند. اطلاعات خدمات و راه‌های ارتباط با تیم پشتیبانی و فروش در https://hamkaran.cloud/ در دسترس است. مشتریان می‌توانند از پنل https://cp.hamkaran.cloud/ نیز برای دریافت پشتیبانی استفاده کنند.
+
+پس از ساخت ویجت در پنل همکاران، کلید ویجت را در تنظیمات افزونه وارد کنید، اتصال سرویس را بپذیرید و چت را فعال کنید. در بخش قواعد نمایش، صفحات دلخواه و استثناها را مشخص کنید. در بخش بارگذاری و حریم خصوصی نیز می‌توانید زمان بارگذاری و انتظار برای رضایت بازدیدکننده را تنظیم کنید.
 
 Hamgoo Live Chat connects a WordPress website to the Hamkaran cloud chat service.
 Your team handles conversations in the Hamkaran panel. The plugin manages installation, page rules and loading.
@@ -29,7 +37,7 @@ Features:
 
 * Connect using only the widget key; no account password or private API token.
 * A dedicated navy and blue administration page.
-* Bundled English source strings and complete Persian, Arabic, Russian and Urdu translations.
+* English source strings and support for WordPress language packs.
 * Plugin-only administration language selection using installed WordPress language packs, with RTL support.
 * Include or exclude published pages and posts using content search.
 * Select public content types, homepage, blog index, archives, search and 404 pages.
@@ -46,7 +54,7 @@ Features:
 The panel uses Hamkaran colors and local Vazirmatn v33.003 (SIL Open Font License 1.1; assets/fonts/vazirmatn/OFL.txt).
 Font source: https://github.com/rastikerdar/vazirmatn
 Actual chat colors, text, position, response hours and agent behavior are configured in Hamgoo.
-Bundled translations cover the WordPress plugin; they do not translate the remote chat service.
+Plugin translations cover the WordPress plugin; the remote chat service is configured in Hamgoo.
 
 == External services ==
 
@@ -79,6 +87,13 @@ Service: https://hamkaran.cloud/
 Service privacy policy: https://hamkaran.cloud/privacy-policy/
 Service agreement: https://hamkaran.cloud/%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C/
 Pusher realtime client privacy policy (Bird): https://bird.com/legal/privacy
+
+== Screenshots ==
+
+1. گفتگوی آنلاین با بازدیدکنندگان سایت.
+2. اتصال ویجت از صفحه تنظیمات افزونه.
+3. انتخاب صفحات نمایش چت و استثناها.
+4. تنظیم روش و زمان بارگذاری چت.
 
 == Installation ==
 
@@ -144,6 +159,10 @@ Clear page and CDN caches after saving. If needed, exclude hamgoo-loader, Hamgoo
 Preserve the configured loading and consent rules. The theme must use wp_head() and wp_footer().
 
 == Changelog ==
+
+= 1.0.5 =
+
+* Expand the Persian introduction and clarify translation availability.
 
 = 1.0.4 =
 
