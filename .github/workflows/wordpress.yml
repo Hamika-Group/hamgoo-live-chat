@@ -67,6 +67,8 @@ jobs:
           gh release download "v$VERSION" --pattern "$SLUG-$VERSION.zip" --pattern SHA256SUMS --dir dist
           (cd dist && sha256sum --check SHA256SUMS)
           python3 -c 'import os, zipfile; zipfile.ZipFile("dist/hamgoo-live-chat-" + os.environ["VERSION"] + ".zip").extractall("dist/wordpress")'
+      - name: Install Subversion
+        run: sudo apt-get update && sudo apt-get install -y subversion
       - name: Prepare SVN release
         run: |
           svn checkout --non-interactive "https://plugins.svn.wordpress.org/$SLUG/" svn
