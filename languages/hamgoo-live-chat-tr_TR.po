@@ -1,0 +1,631 @@
+# Hamgoo Live Chat. GPL-2.0-or-later.
+msgid ""
+msgstr "Project-Id-Version: Hamgoo Live Chat 1.0.6\nReport-Msgid-Bugs-To: https://hamkaran.cloud/\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: tr_TR\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Domain: hamgoo-live-chat\n"
+
+#: includes/class-admin.php:53 includes/class-admin.php:193
+msgid "Hamgoo Live Chat"
+msgstr "Hamgoo Canlı Sohbet"
+
+#: includes/class-admin.php:53
+msgid "Hamgoo"
+msgstr "Hamgoo"
+
+#: includes/class-admin.php:70
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/class-admin.php:88
+msgid "Checking service configuration…"
+msgstr "Hizmet yapılandırması kontrol ediliyor…"
+
+#: includes/class-admin.php:89
+msgid "Configuration received. Open your website and send a test message to verify the full connection and allowed domain."
+msgstr "Yapılandırma alındı. Web sitenizi açın ve tam bağlantıyı ve izin verilen etki alanını doğrulamak için bir test mesajı gönderin."
+
+#: includes/class-admin.php:90
+msgid "The service refused this request. Check the subscription, widget status and allowed domain in Hamgoo."
+msgstr "Servis bu isteği reddetti. Hamgoo'de aboneliği, widget durumunu ve izin verilen etki alanını kontrol edin."
+
+#: includes/class-admin.php:91
+msgid "Widget not found. Check the saved key and whether the widget is active."
+msgstr "Widget bulunamadı. Kaydedilen anahtarı ve widget'ın etkin olup olmadığını kontrol edin."
+
+#: includes/class-admin.php:92
+msgid "The check could not complete. Check your network, browser privacy settings and service availability."
+msgstr "Kontrol tamamlanamadı. Ağınızı, tarayıcı gizlilik ayarlarınızı ve hizmet kullanılabilirliğini kontrol edin."
+
+#: includes/class-admin.php:93
+msgid "No published content found."
+msgstr "Yayınlanmış içerik bulunamadı."
+
+#: includes/class-admin.php:94
+msgid "Search failed. Reload the page and try again."
+msgstr "Arama başarısız oldu. Sayfayı yeniden yükleyip tekrar deneyin."
+
+#: includes/class-admin.php:95 includes/class-admin.php:165
+msgid "Remove"
+msgstr "Kaldırmak"
+
+#: includes/class-admin.php:96
+msgid "You have unsaved changes."
+msgstr "Kaydedilmemiş değişiklikleriniz var."
+
+#: includes/class-admin.php:97 includes/class-admin.php:348
+msgid "All settings are saved."
+msgstr "Tüm ayarlar kaydedilir."
+
+#: includes/class-admin.php:155
+msgid "Search by title (at least 2 characters)"
+msgstr "Başlığa göre ara (en az 2 karakter)"
+
+#: includes/class-admin.php:194
+msgid "Enabled on eligible pages"
+msgstr "Uygun sayfalarda etkinleştirildi"
+
+#: includes/class-admin.php:194
+msgid "Chat is disabled"
+msgstr "Sohbet devre dışı bırakıldı"
+
+#: includes/class-admin.php:194 includes/class-admin.php:330
+msgid "Open Hamgoo panel"
+msgstr "Hamgoo panelini açın"
+
+#: includes/class-admin.php:199
+msgid "Plugin sections"
+msgstr "Eklenti bölümleri"
+
+#: includes/class-admin.php:202
+msgid "Connect & start"
+msgstr "Bağlan ve başlat"
+
+#: includes/class-admin.php:203
+msgid "Display rules"
+msgstr "Kuralları görüntüle"
+
+#: includes/class-admin.php:204
+msgid "Loading & privacy"
+msgstr "Yükleme ve gizlilik"
+
+#: includes/class-admin.php:205
+msgid "Guide & support"
+msgstr "Rehberlik ve destek"
+
+#: includes/class-admin.php:215
+msgid "A conversation starts here"
+msgstr "Burada bir konuşma başlıyor"
+
+#: includes/class-admin.php:215
+msgid "Be there when customers need you."
+msgstr "Müşterilerin size ihtiyacı olduğunda orada olun."
+
+#: includes/class-admin.php:215
+msgid "Connect your website to Hamgoo. Your team replies from the Hamkaran panel, and you decide where chat appears."
+msgstr "Web sitenizi Hamgoo'ye bağlayın. Ekibiniz Hamkaran panelinden yanıt verir ve sohbetin nerede görüneceğine siz karar verirsiniz."
+
+#: includes/class-admin.php:215
+msgid "I have a widget key"
+msgstr "Bir widget anahtarım var"
+
+#: includes/class-admin.php:219
+msgid "Connect your widget"
+msgstr "Widget'ınızı bağlayın"
+
+#: includes/class-admin.php:219
+msgid "One key. No installation scripts or panel password."
+msgstr "Bir anahtar. Kurulum komut dosyası veya panel şifresi yok."
+
+#: includes/class-admin.php:220
+msgid "Widget key"
+msgstr "Widget tuşu"
+
+#: includes/class-admin.php:222
+msgid "In Hamgoo: Settings → Widget. Copy the key shown beside your widget. Only the cw_… value belongs here."
+msgstr "Hamgoo'de: Ayarlar → Widget. Widget'ınızın yanında gösterilen anahtarı kopyalayın. Yalnızca cw_… değeri buraya aittir."
+
+#: includes/class-admin.php:223
+msgid "I accept connecting this site to Hamkaran chat and displaying its branding link inside the chat widget."
+msgstr "Bu siteyi Hamkaran sohbete bağlamayı ve marka bağlantısını sohbet widget'ında görüntülemeyi kabul ediyorum."
+
+#: includes/class-admin.php:223
+msgid "The widget contacts an external service and processes visitor information when loaded. Read the privacy details before enabling."
+msgstr "Widget, harici bir hizmetle iletişim kurar ve yüklendiğinde ziyaretçi bilgilerini işler. Etkinleştirmeden önce gizlilik ayrıntılarını okuyun."
+
+#: includes/class-admin.php:224 includes/class-settings.php:108
+msgid "Service privacy policy"
+msgstr "Hizmet gizlilik politikası"
+
+#: includes/class-admin.php:224 includes/class-admin.php:350
+msgid "Service agreement"
+msgstr "Hizmet sözleşmesi"
+
+#: includes/class-admin.php:226
+msgid "Enable live chat"
+msgstr "Canlı sohbeti etkinleştir"
+
+#: includes/class-admin.php:226
+msgid "Requires a valid saved key and acceptance of the service connection."
+msgstr "Geçerli bir kayıtlı anahtar ve servis bağlantısının kabul edilmesini gerektirir."
+
+#: includes/class-admin.php:227
+msgid "Check saved widget configuration"
+msgstr "Kaydedilen widget yapılandırmasını kontrol edin"
+
+#: includes/class-admin.php:227
+msgid "Open website to test"
+msgstr "Test etmek için web sitesini açın"
+
+#: includes/class-admin.php:228
+msgid "This check makes a request only when clicked, using the saved key. It checks configuration, not message delivery."
+msgstr "Bu kontrol, kaydedilen anahtarı kullanarak yalnızca tıklandığında bir istekte bulunur. Mesaj teslimini değil yapılandırmayı kontrol eder."
+
+#: includes/class-admin.php:232
+msgid "New to Hamgoo?"
+msgstr "Hamgoo'de yeni misiniz?"
+
+#: includes/class-admin.php:232
+msgid "Give your customers a direct line to your team."
+msgstr "Müşterilerinize ekibinize doğrudan bir hat verin."
+
+#: includes/class-admin.php:232
+msgid "An active Hamgoo service and a widget created in your account are required. Visit Hamkaran to learn about the service, purchase options and consultation."
+msgstr "Etkin bir Hamgoo hizmeti ve hesabınızda oluşturulmuş bir widget gereklidir. Hizmet, satın alma seçenekleri ve danışmanlık hakkında bilgi edinmek için Hamkaran adresini ziyaret edin."
+
+#: includes/class-admin.php:232
+msgid "Explore service & purchase"
+msgstr "Hizmeti ve satın almayı keşfedin"
+
+#: includes/class-admin.php:232
+msgid "Get consultation"
+msgstr "Danışmanlık alın"
+
+#: includes/class-admin.php:236
+msgid "Plugin language"
+msgstr "Eklenti dili"
+
+#: includes/class-admin.php:237
+msgid "Administration language"
+msgstr "Yönetim dili"
+
+#: includes/class-admin.php:241
+msgid "Follow WordPress user language"
+msgstr "WordPress kullanıcı dilini takip edin"
+
+#: includes/class-admin.php:251
+msgid "Changes only this plugin panel. Save to apply. Chat appearance and messages are managed in Hamgoo."
+msgstr "Yalnızca bu eklenti panelini değiştirir. Başvurmak için kaydedin. Sohbet görünümü ve mesajlar Hamgoo'de yönetilir."
+
+#: includes/class-admin.php:255
+msgid "The right pages, the right moment"
+msgstr "Doğru sayfalar, doğru an"
+
+#: includes/class-admin.php:255
+msgid "Choose where chat appears."
+msgstr "Sohbetin nerede görüneceğini seçin."
+
+#: includes/class-admin.php:255
+msgid "Excluded pages never receive the chat loader. Exclusions always override inclusions."
+msgstr "Hariç tutulan sayfalar hiçbir zaman sohbet yükleyiciyi almaz. Hariç tutulanlar her zaman dahil edilenleri geçersiz kılar."
+
+#: includes/class-admin.php:257
+msgid "Display scope"
+msgstr "Kapsamı görüntüle"
+
+#: includes/class-admin.php:259
+msgid "All public pages"
+msgstr "Tüm genel sayfalar"
+
+#: includes/class-admin.php:259
+msgid "Show throughout the website, except your exclusions."
+msgstr "İstisnalarınız hariç, web sitesi genelinde gösterin."
+
+#: includes/class-admin.php:260
+msgid "Selected pages only"
+msgstr "Yalnızca seçilen sayfalar"
+
+#: includes/class-admin.php:260
+msgid "A page must match at least one inclusion below."
+msgstr "Bir sayfa aşağıdaki eklemelerden en az biriyle eşleşmelidir."
+
+#: includes/class-admin.php:263
+msgid "Include individual pages or posts"
+msgstr "Tek tek sayfaları veya gönderileri dahil edin"
+
+#: includes/class-admin.php:264
+msgid "Search published content and select results. Selected items stay attached to their IDs even when their URLs change."
+msgstr "Yayınlanan içeriği arayın ve sonuçları seçin. Seçilen öğeler, URL'leri değişse bile kimliklerine bağlı kalır."
+
+#: includes/class-admin.php:265
+msgid "Include content types"
+msgstr "İçerik türlerini dahil et"
+
+#: includes/class-admin.php:270
+msgid "Include special pages"
+msgstr "Özel sayfalar ekleyin"
+
+#: includes/class-admin.php:271
+msgid "Include paths"
+msgstr "Yolları dahil et"
+
+#: includes/class-admin.php:275
+msgid "Always exclude"
+msgstr "Her zaman hariç tut"
+
+#: includes/class-admin.php:275
+msgid "These rules apply in both display modes."
+msgstr "Bu kurallar her iki görüntüleme modunda da geçerlidir."
+
+#: includes/class-admin.php:276
+msgid "Exclude individual pages or posts"
+msgstr "Tek tek sayfaları veya gönderileri hariç tutun"
+
+#: includes/class-admin.php:277
+msgid "Exclude special pages"
+msgstr "Özel sayfaları hariç tut"
+
+#: includes/class-admin.php:278
+msgid "Exclude paths"
+msgstr "Yolları hariç tut"
+
+#: includes/class-admin.php:279
+msgid "One path per line, relative to the WordPress home URL. /contact matches that page; /services/* matches paths inside services. Query strings are ignored and trailing slashes are equivalent. Use /* for every path. /services/* does not include /services itself."
+msgstr "WordPress ana sayfa URL'sine göre satır başına bir yol. /contact bu sayfayla eşleşir; /services/* hizmetlerin içindeki yolları eşleştirir. Sorgu dizeleri göz ardı edilir ve sondaki eğik çizgiler eşdeğerdir. Her yol için /* kullanın. /services/*, /services'in kendisini içermez."
+
+#: includes/class-admin.php:282
+msgid "Devices"
+msgstr "Cihazlar"
+
+#: includes/class-admin.php:286
+msgid "Mobile & desktop"
+msgstr "Mobil ve masaüstü"
+
+#: includes/class-admin.php:287
+msgid "Mobile only"
+msgstr "Yalnızca mobil"
+
+#: includes/class-admin.php:288
+msgid "Desktop only"
+msgstr "Yalnızca masaüstü"
+
+#: includes/class-admin.php:293
+msgid "Mobile means a viewport up to 767px wide. The browser checks this before connecting, so cached pages can be shared safely between devices."
+msgstr "Mobil, 767 piksel genişliğe kadar bir görüntü alanı anlamına gelir. Tarayıcı bağlanmadan önce bunu kontrol eder, böylece önbelleğe alınan sayfalar cihazlar arasında güvenli bir şekilde paylaşılabilir."
+
+#: includes/class-admin.php:297
+msgid "Keep your pages focused"
+msgstr "Sayfalarınızın odaklanmasını sağlayın"
+
+#: includes/class-admin.php:297
+msgid "Control when chat connects."
+msgstr "Sohbetin ne zaman bağlanacağını kontrol edin."
+
+#: includes/class-admin.php:297
+msgid "The remote widget is requested only when the selected loading condition is met."
+msgstr "Uzak widget yalnızca seçilen yükleme koşulu karşılandığında istenir."
+
+#: includes/class-admin.php:299
+msgid "Loading strategy"
+msgstr "Strateji yükleniyor"
+
+#: includes/class-admin.php:302
+msgid "After the page loads · Recommended"
+msgstr "Sayfa yüklendikten sonra · Önerilen"
+
+#: includes/class-admin.php:302
+msgid "Wait for the window load event and an idle browser moment, with a short fallback timeout."
+msgstr "Kısa bir geri dönüş zaman aşımı ile pencere yükleme olayını ve boşta kalan tarayıcı anını bekleyin."
+
+#: includes/class-admin.php:303
+msgid "After a delay"
+msgstr "Bir gecikmeden sonra"
+
+#: includes/class-admin.php:303
+msgid "Wait the selected number of seconds after the page loads."
+msgstr "Sayfa yüklendikten sonra seçilen saniye kadar bekleyin."
+
+#: includes/class-admin.php:304
+msgid "Only when the visitor clicks"
+msgstr "Yalnızca ziyaretçi tıkladığında"
+
+#: includes/class-admin.php:304
+msgid "Show a lightweight local chat button. Load the service after it is clicked; the visitor can then open the Hamgoo widget."
+msgstr "Hafif bir yerel sohbet düğmesi gösterin. Hizmeti tıklandıktan sonra yükleyin; ziyaretçi daha sonra Hamgoo widget'ını açabilir."
+
+#: includes/class-admin.php:309
+msgid "Delay in seconds (0–120)"
+msgstr "Saniye cinsinden gecikme (0–120)"
+
+#: includes/class-admin.php:310
+msgid "These options can reduce initial network work. Search ranking and performance scores also depend on your theme, content and the remote widget."
+msgstr "Bu seçenekler başlangıçtaki ağ çalışmasını azaltabilir. Arama sıralaması ve performans puanları aynı zamanda temanıza, içeriğinize ve uzak widget'ınıza da bağlıdır."
+
+#: includes/class-admin.php:313
+msgid "Visitor privacy"
+msgstr "Ziyaretçi gizliliği"
+
+#: includes/class-admin.php:314
+msgid "Wait for consent from my cookie manager"
+msgstr "Çerez yöneticimin onayını bekliyorum"
+
+#: includes/class-admin.php:314
+msgid "No remote connection or local chat button appears until your consent integration allows chat. This plugin does not provide a cookie banner."
+msgstr "Onay entegrasyonunuz sohbete izin verene kadar hiçbir uzaktan bağlantı veya yerel sohbet düğmesi görünmez. Bu eklenti bir çerez başlığı sağlamaz."
+
+#: includes/class-admin.php:315
+msgid "When this option is enabled, your consent manager must call window.HamgooLiveChat.grantConsent() after approval and window.HamgooLiveChat.revokeConsent() after withdrawal. Existing chats are stopped on reload after withdrawal; an already loaded third-party widget cannot be fully unloaded by this plugin."
+msgstr "Bu seçenek etkinleştirildiğinde izin yöneticinizin onay sonrasında window.HamgooLiveChat.grantConsent()'yi, geri çekilme sonrasında da window.HamgooLiveChat.revokeConsent()'yi araması gerekir. Mevcut sohbetler, çekilmenin ardından yeniden yükleme sırasında durdurulur; önceden yüklenmiş bir üçüncü taraf widget'ı bu eklenti tarafından tamamen kaldırılamaz."
+
+#: includes/class-admin.php:316
+msgid "Consent is kept in memory for this page only. Your consent manager should apply the visitor choice on every page. Until it grants consent, chat remains unavailable."
+msgstr "Onay sadece bu sayfa için hafızada tutulur. İzin yöneticiniz ziyaretçi seçimini her sayfada uygulamalıdır. Onay verilene kadar sohbet kullanılamayacaktır."
+
+#: includes/class-admin.php:317
+msgid "When loaded, the widget contacts Hamkaran and the realtime provider. Chat can send page URL, title, referrer, browser, operating system, session details and visitor-entered contact information, messages and files. Browser storage maintains the conversation. Voice recording requests microphone permission."
+msgstr "Widget yüklendiğinde Hamkaran ve gerçek zamanlı sağlayıcıyla iletişim kurar. Sohbet, sayfa URL'sini, başlığı, yönlendireni, tarayıcıyı, işletim sistemini, oturum ayrıntılarını ve ziyaretçinin girdiği iletişim bilgilerini, mesajları ve dosyaları gönderebilir. Tarayıcı depolaması konuşmayı korur. Ses kaydı mikrofon izni ister."
+
+#: includes/class-admin.php:318
+msgid "Read the service privacy policy"
+msgstr "Hizmet gizlilik politikasını okuyun"
+
+#: includes/class-admin.php:319
+msgid "Suggested disclosure text is available in WordPress Settings → Privacy. Adapt it to your site and service configuration."
+msgstr "Önerilen açıklama metnine WordPress Ayarlar → Gizlilik bölümünden ulaşılabilir. Bunu sitenize ve hizmet yapılandırmanıza uyarlayın."
+
+#: includes/class-admin.php:320
+msgid "Delete plugin settings when uninstalling"
+msgstr "Kaldırma sırasında eklenti ayarlarını silin"
+
+#: includes/class-admin.php:320
+msgid "Deactivation keeps settings. Uninstalling with this option enabled removes settings only on this site; cloud conversations are unaffected."
+msgstr "Devre dışı bırakıldığında ayarlar korunur. Bu seçenek etkinken yüklemeyi kaldırmak yalnızca bu sitedeki ayarları kaldırır; bulut konuşmaları etkilenmez."
+
+#: includes/class-admin.php:324
+msgid "A clear path to your first conversation"
+msgstr "İlk konuşmanıza giden net bir yol"
+
+#: includes/class-admin.php:324
+msgid "Setup guide & answers"
+msgstr "Kurulum kılavuzu ve yanıtları"
+
+#: includes/class-admin.php:324
+msgid "Appearance and agent replies are managed in Hamgoo. WordPress manages installation and page rules."
+msgstr "Görünüm ve temsilci yanıtları Hamgoo'de yönetilir. WordPress, kurulumu ve sayfa kurallarını yönetir."
+
+#: includes/class-admin.php:325
+msgid "Start in four steps"
+msgstr "Dört adımda başlayın"
+
+#: includes/class-admin.php:326
+msgid "Activate the Hamgoo service in your Hamkaran account. Open Settings → Widget, create an active widget and add your website to its allowed domains."
+msgstr "Hamkaran hesabınızda Hamgoo hizmetini etkinleştirin. Ayarlar → Widget'ı açın, etkin bir widget oluşturun ve web sitenizi izin verilen alan adlarına ekleyin."
+
+#: includes/class-admin.php:327
+msgid "Copy the widget key shown beside the widget, enter it in Connect & start, accept the service connection and enable chat."
+msgstr "Widget'ın yanında gösterilen widget anahtarını kopyalayın, Bağlan ve başlat'a girin, servis bağlantısını kabul edin ve sohbeti etkinleştirin."
+
+#: includes/class-admin.php:328
+msgid "Choose display rules and a loading strategy, then save. Remove any older copy of the installation scripts from your theme, tag manager or code-insertion plugin."
+msgstr "Görüntüleme kurallarını ve yükleme stratejisini seçip kaydedin. Kurulum komut dosyalarının eski kopyalarını temanızdan, etiket yöneticinizden veya kod ekleme eklentinizden kaldırın."
+
+#: includes/class-admin.php:329
+msgid "Clear your page cache. Open an eligible page as a visitor, start a conversation and confirm that your team receives and can reply to the message in Hamgoo."
+msgstr "Sayfa önbelleğinizi temizleyin. Ziyaretçi olarak uygun bir sayfayı açın, bir görüşme başlatın ve ekibinizin Hamgoo'deki mesajı alıp yanıtlayabileceğini doğrulayın."
+
+#: includes/class-admin.php:336
+msgid "Need a hand?"
+msgstr "Yardıma mı ihtiyacınız var?"
+
+#: includes/class-admin.php:336
+msgid "Existing customers can contact support through the Hamkaran panel. For service information, purchase or consultation, visit the Hamkaran website."
+msgstr "Mevcut müşteriler Hamkaran paneli aracılığıyla destek ekibiyle iletişime geçebilir. Servis bilgileri, satın alma veya danışma için Hamkaran web sitesini ziyaret edin."
+
+#: includes/class-admin.php:336
+msgid "Support in your panel"
+msgstr "Panelinizde destek"
+
+#: includes/class-admin.php:336
+msgid "Service & consultation"
+msgstr "Servis ve danışmanlık"
+
+#: includes/class-admin.php:340
+msgid "YOUR CHAT SETUP"
+msgstr "SOHBET KURULUMUNUZ"
+
+#: includes/class-admin.php:340
+msgid "Ready for a conversation?"
+msgstr "Konuşmaya hazır mısınız?"
+
+#: includes/class-admin.php:341
+msgid "Widget key saved"
+msgstr "Widget anahtarı kaydedildi"
+
+#: includes/class-admin.php:341
+msgid "Add your widget key"
+msgstr "Widget anahtarınızı ekleyin"
+
+#: includes/class-admin.php:342
+msgid "Chat enabled"
+msgstr "Sohbet etkinleştirildi"
+
+#: includes/class-admin.php:342
+msgid "Enable chat after setup"
+msgstr "Kurulumdan sonra sohbeti etkinleştirin"
+
+#: includes/class-admin.php:343
+msgid "All pages, with exclusions"
+msgstr "Hariç tutulanlar hariç tüm sayfalar"
+
+#: includes/class-admin.php:343
+msgid "Only selected pages"
+msgstr "Yalnızca seçili sayfalar"
+
+#: includes/class-admin.php:344
+msgid "Illustrative preview. Actual widget colors, position and messages come from your Hamgoo settings."
+msgstr "Açıklayıcı önizleme. Gerçek widget renkleri, konumu ve mesajları Hamgoo ayarlarınızdan gelir."
+
+#: includes/class-admin.php:345
+msgid "Your brand, your conversation"
+msgstr "Sizin markanız, sizin sohbetiniz"
+
+#: includes/class-admin.php:345
+msgid "Change colors, welcome text, launcher position and response hours in the Hamgoo panel. Changes there are used by your connected widget."
+msgstr "Hamgoo panelinde renkleri, karşılama metnini, başlatıcı konumunu ve yanıt saatlerini değiştirin. Buradaki değişiklikler bağlı widget'ınız tarafından kullanılır."
+
+#: includes/class-admin.php:345
+msgid "Manage widget appearance"
+msgstr "Widget görünümünü yönet"
+
+#: includes/class-admin.php:348
+msgid "Save settings"
+msgstr "Ayarları kaydet"
+
+#: includes/class-admin.php:350
+msgid "Privacy"
+msgstr "Mahremiyet"
+
+#: includes/class-admin.php:367
+msgid "WooCommerce page choices appear when WooCommerce is active."
+msgstr "WooCommerce etkin olduğunda WooCommerce sayfa seçenekleri görünür."
+
+#: includes/class-admin.php:373
+msgid "Why does chat not appear?"
+msgstr "Sohbet neden görünmüyor?"
+
+#: includes/class-admin.php:373
+msgid "Check the saved key, enable switch, accepted service connection, active subscription and widget, allowed domain, display exclusions and device choice. With consent mode, your cookie manager must grant consent. In click mode, click the local button. Clear caches after saving."
+msgstr "Kaydedilen anahtarı, etkinleştirme anahtarını, kabul edilen hizmet bağlantısını, etkin aboneliği ve widget'ı, izin verilen etki alanını, hariç tutulanları görüntülemeyi ve cihaz seçimini kontrol edin. İzin modunda çerez yöneticinizin izin vermesi gerekir. Tıklama modunda yerel düğmeye tıklayın. Kaydettikten sonra önbellekleri temizleyin."
+
+#: includes/class-admin.php:374
+msgid "Where do I change colors and response hours?"
+msgstr "Renkleri ve yanıt saatlerini nereden değiştirebilirim?"
+
+#: includes/class-admin.php:374
+msgid "In the Hamgoo panel: Settings → Widget for appearance and Settings → Response hours for availability. The WordPress plugin uses those settings."
+msgstr "Hamgoo panelinde: Ayarlar → Görünüm için widget ve Ayarlar → Kullanılabilirlik için yanıt saatleri. WordPress eklentisi bu ayarları kullanır."
+
+#: includes/class-admin.php:375
+msgid "Can I use this without a Hamgoo account?"
+msgstr "Bunu Hamgoo hesabı olmadan kullanabilir miyim?"
+
+#: includes/class-admin.php:375
+msgid "You can install and explore the settings, but live chat requires an active Hamgoo service and your own widget key. Visit Hamkaran for purchase and consultation."
+msgstr "Ayarları yükleyebilir ve keşfedebilirsiniz ancak canlı sohbet, etkin bir Hamgoo hizmeti ve kendi widget anahtarınızı gerektirir. Satın alma ve danışma için Hamkaran adresini ziyaret edin."
+
+#: includes/class-admin.php:376
+msgid "How do I avoid duplicate widgets?"
+msgstr "Yinelenen widget'ları nasıl önleyebilirim?"
+
+#: includes/class-admin.php:376
+msgid "Remove the earlier Hamkaran installation scripts from your theme, tag manager and other plugins. This loader avoids inserting the same script twice, but cannot reconcile different keys installed by another tool."
+msgstr "Önceki Hamkaran kurulum komut dosyalarını temanızdan, etiket yöneticinizden ve diğer eklentilerden kaldırın. Bu yükleyici aynı betiğin iki kez eklenmesini önler ancak başka bir araç tarafından yüklenen farklı anahtarları uzlaştıramaz."
+
+#: includes/class-admin.php:377
+msgid "What about cache and optimization plugins?"
+msgstr "Önbellek ve optimizasyon eklentileri ne olacak?"
+
+#: includes/class-admin.php:377
+msgid "Clear page and CDN caches after changes. If JavaScript optimization breaks chat, exclude hamgoo-loader, HamgooLiveChatLoader and cp.hamkaran.cloud/widget/chat.js from combining or delayed execution. Selected loading and consent rules must still be preserved."
+msgstr "Değişikliklerden sonra sayfayı ve CDN önbelleklerini temizleyin. JavaScript optimizasyonu sohbeti bozarsa hamgoo-loader, HamgooLiveChatLoader ve cp.hamkaran.cloud/widget/chat.js'yi birleştirme veya gecikmeli yürütmeden hariç tutun. Seçilen yükleme ve izin kuralları korunmaya devam etmelidir."
+
+#: includes/class-admin.php:378
+msgid "Does this improve Google rankings?"
+msgstr "Bu Google sıralamalarını iyileştirir mi?"
+
+#: includes/class-admin.php:378
+msgid "Page exclusions and deferred loading reduce unnecessary work. The plugin does not change your SEO metadata or guarantee rankings. Test the final website performance, including the remote widget."
+msgstr "Sayfa hariç tutmaları ve ertelenmiş yükleme gereksiz işleri azaltır. Eklenti SEO meta verilerinizi değiştirmez veya sıralamayı garanti etmez. Uzak widget da dahil olmak üzere son web sitesi performansını test edin."
+
+#: includes/class-admin.php:379
+msgid "Is the widget key a secret?"
+msgstr "Widget anahtarı bir sır mı?"
+
+#: includes/class-admin.php:379
+msgid "It is a public installation identifier visible in eligible website pages, not your panel password. Restrict allowed domains in Hamgoo. Never enter account passwords or private API tokens here."
+msgstr "Bu, panel şifreniz değil, uygun web sitesi sayfalarında görünen genel bir kurulum tanımlayıcısıdır. Hamgoo'de izin verilen etki alanlarını kısıtlayın. Buraya asla hesap şifrelerini veya özel API belirteçlerini girmeyin."
+
+#: includes/class-admin.php:380
+msgid "Where are chats stored?"
+msgstr "Sohbetler nerede saklanıyor?"
+
+#: includes/class-admin.php:380
+msgid "Conversations are handled by the Hamkaran cloud service. This plugin stores connection and display settings in WordPress and does not copy chat messages into WordPress."
+msgstr "Konuşmalar Hamkaran bulut hizmeti tarafından yönetilir. Bu eklenti, bağlantı ve ekran ayarlarını WordPress'de saklar ve sohbet mesajlarını WordPress'ye kopyalamaz."
+
+#: includes/class-admin.php:381
+msgid "Does it work with page builders and multisite?"
+msgstr "Sayfa oluşturucularla ve çoklu siteyle çalışıyor mu?"
+
+#: includes/class-admin.php:381
+msgid "It uses standard WordPress frontend hooks and requires the theme to call wp_head() and wp_footer(). Page builders do not need a separate integration. In multisite, each site has its own widget key and settings; configure sites individually."
+msgstr "Standart WordPress ön uç kancalarını kullanır ve temanın wp_head() ve wp_footer()'ı çağırmasını gerektirir. Sayfa oluşturucuların ayrı bir entegrasyona ihtiyacı yoktur. Çoklu sitede her sitenin kendi widget anahtarı ve ayarları vardır; siteleri ayrı ayrı yapılandırın."
+
+#: includes/class-frontend.php:33
+msgid "Chat with us"
+msgstr "Bizimle sohbet edin"
+
+#: includes/class-frontend.php:34
+msgid "Connecting to chat…"
+msgstr "Sohbete bağlanılıyor…"
+
+#: includes/class-frontend.php:35
+msgid "Chat could not load. Try again."
+msgstr "Sohbet yüklenemedi. Tekrar deneyin."
+
+#: includes/class-rules.php:13
+msgid "Front page"
+msgstr "Ön sayfa"
+
+#: includes/class-rules.php:14
+msgid "Blog index"
+msgstr "Blog dizini"
+
+#: includes/class-rules.php:15
+msgid "Archives"
+msgstr "Arşivler"
+
+#: includes/class-rules.php:16
+msgid "Search results"
+msgstr "Arama sonuçları"
+
+#: includes/class-rules.php:17
+msgid "404 pages"
+msgstr "404 sayfa"
+
+#: includes/class-rules.php:18
+msgid "WooCommerce shop"
+msgstr "WooCommerce mağazası"
+
+#: includes/class-rules.php:19
+msgid "WooCommerce products"
+msgstr "WooCommerce ürünleri"
+
+#: includes/class-rules.php:20
+msgid "WooCommerce product categories and tags"
+msgstr "WooCommerce ürün kategorileri ve etiketleri"
+
+#: includes/class-rules.php:21
+msgid "WooCommerce cart"
+msgstr "WooCommerce sepeti"
+
+#: includes/class-rules.php:22
+msgid "WooCommerce checkout"
+msgstr "WooCommerce ödeme"
+
+#: includes/class-rules.php:23
+msgid "WooCommerce account"
+msgstr "WooCommerce hesabı"
+
+#: includes/class-settings.php:60
+msgid "Enter only the widget key: cw_ followed by 32 letters or numbers. Do not paste the installation scripts."
+msgstr "Yalnızca widget anahtarını girin: cw_ ve ardından 32 harf veya rakam. Kurulum komut dosyalarını yapıştırmayın."
+
+#: includes/class-settings.php:85
+msgid "Chat stays disabled until a valid widget key is saved and the external service connection is accepted."
+msgstr "Geçerli bir widget anahtarı kaydedilene ve harici hizmet bağlantısı kabul edilene kadar sohbet devre dışı kalır."
+
+#: includes/class-settings.php:98
+msgid "Paths must start with / and contain no domain, query string, spaces or fragment. Use * as a wildcard."
+msgstr "Yollar / ile başlamalı ve etki alanı, sorgu dizesi, boşluk veya parça içermemelidir. *'ı joker karakter olarak kullanın."
+
+#: includes/class-settings.php:108
+msgid "When Hamgoo chat loads, the visitor browser connects to the Hamkaran cloud service. The service receives network information, including the IP address. When a visitor starts or resumes a chat, page URL, page title, referrer, browser, operating system and session information can be sent. Names, phone numbers, email addresses, messages and attachments supplied by the visitor are processed by the service. The widget uses localStorage and sessionStorage to maintain the chat session. Microphone access is requested only when recording a voice message. Chat records are stored by Hamkaran, not in this plugin's WordPress database. Review the service privacy policy and adapt this text to your site's actual configuration and consent requirements."
+msgstr "Hamgoo sohbet yüklendiğinde ziyaretçi tarayıcısı Hamkaran bulut hizmetine bağlanır. Hizmet, IP adresi de dahil olmak üzere ağ bilgilerini alır. Bir ziyaretçi sohbet başlattığında veya devam ettirdiğinde sayfa URL'si, sayfa başlığı, yönlendiren, tarayıcı, işletim sistemi ve oturum bilgileri gönderilebilir. Ziyaretçi tarafından sağlanan isimler, telefon numaraları, e-posta adresleri, mesajlar ve ekler hizmet tarafından işlenir. Widget, sohbet oturumunu sürdürmek için localStorage ve sessionStorage'yi kullanır. Mikrofon erişimi yalnızca sesli mesaj kaydedilirken istenir. Sohbet kayıtları bu eklentinin WordPress veritabanında değil, Hamkaran tarafından depolanır. Hizmet gizlilik politikasını inceleyin ve bu metni sitenizin gerçek yapılandırma ve izin gereksinimlerine uyarlayın."

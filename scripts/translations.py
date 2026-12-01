@@ -78,7 +78,7 @@ def build():
     extra = set(data) - set(source)
     if missing or extra:
         raise SystemExit("Translation source mismatch.\nMissing: " + repr(sorted(missing)) + "\nExtra: " + repr(sorted(extra)))
-    for locale in ("fa_IR", "ar", "ru_RU", "ur"):
+    for locale in ("fa_IR", "ar", "ru_RU", "ur", "tr_TR"):
         catalog = {"": header(locale)}
         lines = ["# Hamgoo Live Chat. GPL-2.0-or-later.", 'msgid ""', "msgstr " + quote(catalog[""]), ""]
         for message, references in source.items():
