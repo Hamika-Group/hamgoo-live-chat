@@ -1,6 +1,9 @@
 name: Publish approved WordPress.org release
 
 on:
+  workflow_run:
+    workflows: ['Package stable release']
+    types: [completed]
   workflow_dispatch:
     inputs:
       version:
@@ -16,19 +19,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  revision:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - name: Validate release version
+        id: version
+        env:
+          MANUAL_VERSION: ${{ inputs.version }}
+          RELEASE_REF: ${{ github.event.workflow_run.head_branch }}
+        run: |
+          VERSION="${MANUAL_VERSION:-${RELEASE_REF#v}}"
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
+          if [[ -z "$MANUAL_VERSION" && "$RELEASE_REF" != "v$VERSION" ]]; then exit 1; fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
   quality:
+    needs: revision
     uses: ./.github/workflows/ci.yml
     with:
-      ref: v${{ inputs.version }}
+      ref: v${{ needs.revision.outputs.version }}
       wordpress_org: true
     permissions:
       contents: read
   deploy:
-    needs: quality
+    needs: [revision, quality]
     environment: wordpress-org
     runs-on: ubuntu-latest
     env:
-      VERSION: ${{ inputs.version }}
+      VERSION: ${{ needs.revision.outputs.version }}
       SVN_USERNAME: ${{ secrets.WORDPRESS_SVN_USERNAME }}
       SVN_PASSWORD: ${{ secrets.WORDPRESS_SVN_PASSWORD }}
       SLUG: hamgoo-live-chat
@@ -40,7 +60,7 @@ jobs:
           test -n "$SVN_USERNAME" && test -n "$SVN_PASSWORD"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: v${{ inputs.version }}
+          ref: v${{ needs.revision.outputs.version }}
           persist-credentials: false
       - name: Download the checked GitHub release
         run: |
