@@ -3,7 +3,7 @@
  * Plugin Name: Hamgoo Live Chat
  * Plugin URI: https://github.com/Hamika-Group/hamgoo-live-chat
  * Description: Connect Hamgoo live chat with a widget key, choose where it appears, and control when it loads.
- * Version: 1.0.5
+ * Version: 1.0.6
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Author: Hamkaran
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'HAMGOO_VERSION', '1.0.5' );
+define( 'HAMGOO_VERSION', '1.0.6' );
 define( 'HAMGOO_FILE', __FILE__ );
 define( 'HAMGOO_DIR', plugin_dir_path( __FILE__ ) );
 define( 'HAMGOO_URL', plugin_dir_url( __FILE__ ) );

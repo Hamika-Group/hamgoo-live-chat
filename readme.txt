@@ -4,7 +4,7 @@ Tags: live chat, customer support, hamgoo, woocommerce, chat
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -94,6 +94,7 @@ Pusher realtime client privacy policy (Bird): https://bird.com/legal/privacy
 2. اتصال ویجت از صفحه تنظیمات افزونه.
 3. انتخاب صفحات نمایش چت و استثناها.
 4. تنظیم روش و زمان بارگذاری چت.
+5. نمای گفتگوی داخلی در پنل همکاران.
 
 == Installation ==
 
@@ -159,6 +160,10 @@ Clear page and CDN caches after saving. If needed, exclude hamgoo-loader, Hamgoo
 Preserve the configured loading and consent rules. The theme must use wp_head() and wp_footer().
 
 == Changelog ==
+
+= 1.0.6 =
+
+* Add an illustration of the Hamkaran conversation panel.
 
 = 1.0.5 =
 
